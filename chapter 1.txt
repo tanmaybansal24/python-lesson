@@ -1,0 +1,133 @@
+# CHAPTER 1 [Variable, expressions and statements] 
+            - we learn how to make variables and store data in those variables
+
+1. **Constants** - *Fixed values such as numbers, letters, and strings, are called*
+                   *“constants” because their value does not change*
+    >>> print(123)              >>> print(98.6)                    >>> print('Hello world')
+    123                         98.6                               Hello world
+2. **Reserved Words** - *You cannot use reserved words as variable names / identifier*
+
+                            False   await   else    import  pass            
+                            None    break   except  in      raise
+                            True    class   finally is      return
+                            and     continue for    lambda  try
+                            as      def     from    nonlocal while
+                            assert  del     global  not     with
+                            async   elif    if      or      yield
+3. **Variables** - *A variable is a named place in the memory where a programmer can store*
+                   *data and later retrieve the data using the variable “name”. You can change the contents of a variable in a later statement*
+            
+                <<<<**Python Variable Name Rules**>>>>
+
+               • Must start with a letter or underscore _
+               • Must consist of letters, numbers, and underscores
+               • Case Sensitive 
+4. **Sentences or Lines** -
+                     x = 2    *Assignment statement*
+                    x = x + 2 *Assignment with expression*
+                    print(x)  *Print statement*
+5. **Assignment Statements** - *We assign a value to a variable using the assignment statement (=)*
+                            • An assignment statement consists of an expression on the right-hand side and a variable to store the result
+                            x = 3.9 * x * ( 1 - x )
+6. **Numeric Expressions** - Operator Operation
+                                +     Addition
+                                -     Subtraction
+                                *     Multiplication
+                                /     Division
+                                **    Power
+                                //    Floor Division
+                                %     Remainder
+7. **Order of Evaluation** - *When we string operators together - Python must know which one*
+                            *to do first*
+                            x = 1 + 2 * 3 - 4 / 5 ** 6
+8. **Operator Precedence Rules** - *Highest precedence rule to lowest precedence rule:*
+                        • Parentheses are always respected                                 Parenthesis                                   
+                        • Exponentiation (raise to a power)                                Power
+                        • Multiplication, Division, Floor Division, and Remainder          Multiplication
+                        • Addition and Subtraction                                         Addition
+                        • Left to right                                                    Left to Right
+9. **Order of Evaluation
+• When we string operators together - Python must know which one
+to do first
+• This is called “operator precedence”
+• Which operator “takes precedence” over the others?
+x = 1 + 2 * 3 - 4 / 5 ** 6
+10. **Operator Precedence Rules** - *Highest precedence rule to lowest precedence rule:*
+                    • Parentheses are always respected
+                    • Exponentiation (raise to a power)
+                                        • Multiplication, Division, Floor Division, and Remainder
+                    • Addition and Subtraction
+                    • Left to right
+            Remember the rules top to bottom
+                • When writing code - use parentheses
+                • When writing code - keep mathematical expressions simple enough
+                  that they are easy to understand
+                • Break long series of mathematical operations up to make them
+                  more clear
+11. **What Does “Type” Mean?**
+• In Python variables, literals, and                                       >>> ddd = 1 + 4
+constants have a “type”                                                    >>> print(ddd)
+• Python knows the difference between                                      5
+an integer number and a string                                             >>> eee = 'hello ' + 'there'
+• For example “+” means “addition” if                                      >>> print(eee)
+something is a number and                                                  hello there
+“concatenate” if something is a string                                     concatenate = put together
+12. **Type Matters** -
+                                                                                    >>> type(eee)
+    • Python knows what “type” everything is                                        <class'str'>
+    • Some operations are prohibited                                                >>> type('hello')
+    • You cannot “add 1” to a string                                                <class'str'>
+    • We can ask Python what type something is by using the type() function          >>> type(1)
+                                                                                    <class'int'>
+13. **Several Types of Numbers**
+                                                                                    >>> xx = 1
+• Numbers have two main types                                                       >>> type (xx)
+  Integers are whole numbers:                                                       <class'int'>
+  14, -2, 0, 1, 100, 401233                                                         >>> temp = 98.6
+  Floating Point Numbers have                                                       >>> type(temp)
+decimal parts: -2.5 , 0.0, 98.6, 14.0                                               <class'float'>
+• There are other number types - they                                               >>> type(1)
+are variations on float and integer                                                 <class 'int'>
+                                                                                    >>> type(1.0)
+                                                                                    <class'float'>
+14. **Type Conversions**
+                                >>> print(float(99) +100))
+• When you put an integer and   199.0
+floating point in an            >>> i = 42
+expression, the integer is      >>> type(i)
+implicitly converted to a float <class'int'>
+• You can control this with the >>> f = float(i)
+built-in functions int() and    >>> print(f)
+float()                         42.0
+                                >>> type(f)
+                                <class'float'>
+15. **Division** - *Dividing integers and floating point*                       >>> print(10 / 2)
+                   *numbers using the / operator always*                        5.0
+                   *produces a floating point result.*  
+16. **Floor Division** - *Division using // operator always*                    >>> print(9 // 2)
+                         *produces a result that is the floor of*               4
+                         *the division - meaning the result is*
+                         *rounded down to the nearest integer*
+                         *value*            
+17. **String Conversions** - 
+                  • You can also use int() and float() to convert between strings and integers
+                  • You will get an error if the string does not contain numeric characters
+18. **User Input** -
+                  • We can instruct Python to pause and read data from the user using the input() function
+                  • The input() function returns a string
+
+                  name = input('Who are you? ')
+                  print('Welcome', name)
+19. **Converting User Input** - 
+                              • If we want to read a number from the user, we must convert it from a string to a number using a type conversion function
+                              • Later we will deal with bad input data
+                            
+                            floor = input('Europe floor?')
+                            us_floor = int(floor) + 1
+                            print('US floor', us_floor)
+20. **Comments in Python** -
+                          • Anything after a # is ignored by Python
+                          • Why comment?
+                          - Describe what is going to happen in a sequence of code
+                          - Document who wrote the code or other ancillary information
+                          - Turn off a line of code - perhaps temporarily
